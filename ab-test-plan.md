@@ -22,7 +22,7 @@ I will save the full homepage text for both versions before testing. Each trial 
 “You are a University of Iowa undergraduate looking for a coffee shop in Iowa City where you can study alone for two hours. You have just landed on the following homepage. Based only on this page, would you click a link to explore one of its study guides? Answer Yes or No, followed by one sentence explaining your decision.
 
 Homepage text:
-[INSERT THE FULL TEXT OF THE ASSIGNED HOMEPAGE VERSION]”
+Stop Searching. Start Studying. Find a Café That Fits Your Study Style.”
 
 ## Random assignment
 Before collecting responses, I will create 100 assignments containing 50 A labels and 50 B labels, randomly shuffle their order, and save the assignment list. I will run trials in that order.
