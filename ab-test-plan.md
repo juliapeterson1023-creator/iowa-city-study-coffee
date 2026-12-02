@@ -4,7 +4,7 @@
 I will test the main headline on my Study & Sip homepage, index.html.
 
 - Version A: “Coffee shops to study in Iowa City”
-- Version B: “Find Your Next Study Spot: Iowa City Coffee Shops Compared”
+- Version B: “Stop Searching. Start Studying. Find a Café That Fits Your Study Style”
 
 Only the headline will change. All other content, links, and formatting will remain the same.
 
